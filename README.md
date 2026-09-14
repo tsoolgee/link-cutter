@@ -16,7 +16,7 @@
 ## 📥 התקנה
 
 ### תוסף לכרום / אדג'
-1. להוריד את `link-cutter-extension-vX.zip` מ[דף ה-Releases](https://github.com/tsoolgee/link-cutter/releases/latest) ולחלץ.
+1. להוריד את **[link-cutter-extension.zip](https://github.com/tsoolgee/link-cutter/releases/latest/download/link-cutter-extension.zip)** (תמיד הגרסה האחרונה) ולחלץ.
 2. להיכנס ל-`chrome://extensions` (או `edge://extensions`) ולהפעיל **מצב מפתח**.
 3. ללחוץ **טען פריט לא ארוז** (Load unpacked) ולבחור את התיקייה `link-cutter` שחולצה.
 

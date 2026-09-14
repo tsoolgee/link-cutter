@@ -70,7 +70,7 @@ def build_userscript(version):
 def build_zip(version):
     dist = ROOT / "dist"
     dist.mkdir(exist_ok=True)
-    out = dist / f"link-cutter-extension-v{version}.zip"
+    out = dist / "link-cutter-extension.zip"  # שם קבוע, כדי ש-releases/latest/download יעבוד תמיד
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(EXT.iterdir()):
             z.write(f, f"link-cutter/{f.name}")
