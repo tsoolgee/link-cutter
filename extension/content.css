@@ -1,0 +1,122 @@
+.url-editor-overlay {
+  position: absolute;
+  z-index: 9999999;
+  width: 360px;
+  max-width: calc(100vw - 20px);
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+  direction: rtl;
+  color: #0f172a;
+  box-sizing: border-box;
+  text-align: right;
+}
+
+.url-editor-overlay * {
+  box-sizing: border-box;
+}
+
+.url-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 12px;
+  direction: ltr;
+  margin-bottom: 10px;
+  outline: none;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.url-input:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.params-list {
+  max-height: 140px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.param-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.param-item:hover {
+  background-color: #e2e8f0;
+}
+
+.param-text {
+  direction: ltr;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 280px;
+  font-family: monospace;
+  color: #1e293b;
+}
+
+.trash-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 2px 4px;
+  font-size: 13px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+}
+
+.trash-btn:hover {
+  background-color: #fca5a5;
+}
+
+.no-params {
+  font-size: 11px;
+  color: #64748b;
+  text-align: center;
+  padding: 6px;
+}
+
+.url-actions {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  flex: 1;
+  min-width: 65px;
+  padding: 6px 4px;
+  font-size: 10.5px;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #334155;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  text-align: center;
+  font-weight: 500;
+}
+
+.action-btn:hover {
+  background-color: #f1f5f9;
+  border-color: #64748b;
+  color: #0f172a;
+}
